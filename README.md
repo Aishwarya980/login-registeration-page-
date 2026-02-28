@@ -8,6 +8,10 @@ install python latest version
 
  install node :
  npx create-react-app@latest frontend
+
+
+
+ 
  install prerequisite inside frontend folder:
  npm install reac-router bootstrap react-toastify
  
